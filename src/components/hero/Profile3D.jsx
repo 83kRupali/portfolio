@@ -112,7 +112,7 @@ const Profile3D = () => {
           className="absolute inset-12 rounded-full overflow-hidden border-4 border-white/10 shadow-[0_0_70px_rgba(168,85,247,.35)] backdrop-blur-xl"
         >
           <img
-            src="/src/assets/profile.jpg"
+            src="https://res.cloudinary.com/dknz9umvs/image/upload/v1757839585/profile_tr1fn9.jpg"
             alt="Rupali Ramteke"
             className="w-full h-full object-cover"
           />
