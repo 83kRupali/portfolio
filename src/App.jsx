@@ -1,11 +1,11 @@
-import Navigation from "./components/Navigation";
-import Hero from "./components/Hero";
-import Experience from "./components/Experience";
-import Education from "./components/Education";
-import Skills from "./components/Skills";
-import Certifications from "./components/Certifications";
-import Projects from "./components/Projects";
-import Contact from "./components/Contact";
+import Navigation from "./components/navigation/Navigation";
+import Hero from "./components/hero/Hero";
+import Experience from "./components/experience/Experience";
+import Education from "./components/education/Education";
+import Skills from "./components/skills/Skills";
+import Certifications from "./components/certificates/Certifications";
+import Projects from "./components/projects/Projects";
+import Contact from "./components/contact/Contact";
 
 function App() {
   return (
